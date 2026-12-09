@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /agu2026.html
+Disallow: /agu2026
+
+Sitemap: https://jongewirtzman.com/sitemap.xml

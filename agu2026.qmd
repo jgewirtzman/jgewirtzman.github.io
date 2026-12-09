@@ -1,0 +1,55 @@
+---
+title: "AGU 2026: Methane uptake by tree surfaces"
+draft: true
+include-in-header:
+  text: '<meta name="robots" content="noindex, nofollow">'
+---
+
+[Talk GC44F-06 · Thursday 10 December 2026, 17:05–17:15 · Room 2001 - West (MC)]{.muted}
+
+**Assessing methane uptake by tree surfaces: evidence, mechanisms, and approaches.** Jonathan Gewirtzman, Jack Lamb, Jennifer Watts, Luana Krebs, Alexandra Hedgpeth, Alison Hoyt, Ayan Santos Fleischmann, Christian Hettwer, Kathleen Savage, Daniel Petticord, Jane Lucas, Robert B. Jackson.
+
+Thanks for scanning. This page collects the papers behind the talk, including two new methods papers.
+
+## New methods papers
+
+These are preprints and have not yet been peer reviewed. Each PDF includes its Supporting Information.
+
+- **Gewirtzman, J.**, Bréchet, L., Epron, D., Jeffrey, L., Machacova, K., Pangala, S., Savage, K., Ward, N., Stovall, A., Salas-Rabaza, J.A., Ribas, À., Poblador, S., Plain, C., Gauci, V., Escarmena, L., Dannoura, M., Blincow, H., Barba, J. (2026). Guidelines for measuring, reporting, and scaling greenhouse gas fluxes from tree stems across ecosystems. Preprint. [PDF](papers/Gewirtzman_et_al_2026_stem_flux_guidelines_preprint.pdf)
+- **Gewirtzman, J.**, Rosentreter, J.A. (2026). Consequential choices and hidden bias: data processing for chamber-based greenhouse-gas fluxes near detection limits. Preprint. [PDF](papers/Gewirtzman_Rosentreter_2026_chamber_flux_processing_preprint.pdf)
+
+## Papers in the talk
+
+- **Gewirtzman, J.**, Raymond, P.A., Burrows, H., Jeffrey, L., Maher, D., Bradford, M.A., Hatala Matthes, J. (2026). [Ground-to-canopy tree methane fluxes: Implications for scaling and forest budgets](https://doi.org/10.22541/essoar.15012724/v1). Preprint, ESS Open Archive.
+- **Gewirtzman, J.**, Hegwood, N., Burrows, H., Lutz, M., Thompson, G., Duncan, B., Yang, M., Jurado, S., Marra, R., Hatala Matthes, J. (2026). [Contrasting controls on tree methane emissions in upland and wetland forests](https://doi.org/10.64898/2026.01.29.702553). Preprint, bioRxiv.
+- **Gewirtzman†, J.**, Arnold†, W., et al. (2025). [Methane emissions from upland tree stems reflect a balance of microbial production and consumption](https://doi.org/10.1101/2025.09.30.679632). Preprint, bioRxiv.
+- **Gewirtzman†, J.**, Arnold†, W., et al. (2025). [A diverse and distinct microbiome inside living trees](https://doi.org/10.1038/s41586-025-09316-0). *Nature*.
+- **Gewirtzman, J.** (2026). [The global woody surface: A planetary interface for biodiversity, ecosystem function, and climate](https://doi.org/10.1111/gcb.70699). *Global Change Biology*.
+- **Gewirtzman, J.**, Barba, J., Bréchet, L., Epron, D., Jeffrey, L.C., Macháčová, K., Ward, N.D. (2026). [Comment on "Assessment of modeling tree stem methane fluxes using gridded environmental data sets" by Zhao et al. (2026)](https://doi.org/10.22541/essoar.15012723/v1). Preprint, ESS Open Archive.
+
+## TreeGHGDB: help fill the gaps
+
+The first public version of TreeGHGDB, a global database of greenhouse-gas fluxes from tree surfaces, is coming soon. If you, or someone you know, have unpublished tree flux data, especially from tropical forests, dry-climate wetlands or boreal forests, or from above 2 m on stems, branches and leaves, please get in touch. Data providers are invited as co-authors on the data paper, and data can be embargoed or de-identified until they are published.
+
+## Get in touch
+
+Email [jgewirtz@stanford.edu](mailto:jgewirtz@stanford.edu) or [schedule a meeting](https://calendly.com/jon-gewirtzman). All publications are on the [Publications](publications.qmd) page.
+
+## Also at AGU26
+
+All rooms are in the Moscone Center (MC); posters are in the South Poster Hall (Hall ABC).
+
+**My poster**
+
+- [B23L-2433](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2065526) · Poster · Tuesday 8 December, 14:15–17:45. **Hurricane-induced mortality amplifies mangrove methane emissions and switches ecosystems from radiative sink to source.** **Gewirtzman, J.**, Powell, E., Charles, S.P., Xiong, L., Carruthers, L., Stovall, A., Doughty, C., Delaria, E., Wolfe, G., Campbell, A., Rosentreter, J., Tsao, S.S.E., Zhang, M., Poulter, B., Lagomasino, D., Raymond, P.A.
+
+**Co-authored abstracts**
+
+- [B21C-05](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2070992) · Talk · Tuesday 8 December, 09:00–09:10 · Room 3011 - West. **Ecosystem-scale observations reveal widespread methane emissions from upland terrestrial ecosystems: Implications for the global methane budget.** Malone, S.L., Matthes, J., Sturtevant, C., Chen, A., Commane, R., Delwiche, K.B., Desai, A.R., Florian, C., **Gewirtzman, J.**, Jurado, S., Reed, D.E., Chi, J., Iwata, H., Mammarella, I., Lundin, E., Peichl, M., Ueyama, M., Wang, J.
+- [B21L-2390](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2092289) · Poster · Tuesday 8 December, 08:30–12:00. **Isotopic characterization of methane emissions from a seasonally flooded forest in the Brazilian Amazon.** Krebs, L., Lamb, J., Hedgpeth, A., **Gewirtzman, J.**, Melack, J.M., van Asperen, H., Shahan, J., da Silva, J., Weitzman, J.N., Perryman, C.R., Stern, R., dos Santos, D.M., da Silva, T.G., Fleischmann, A.S., Hoyt, A., Jackson, R.B.
+- [B23N-2489](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2093423) · Poster · Tuesday 8 December, 14:15–17:45. **Methane emissions peak with rising floodwaters: First eddy covariance record from a central Amazonian várzea forest.** dos Santos, D., Stern, R., da Silva, T.G., Custodio, L.L.M., Zumak, A., Knox, S., Lamb, J., Hedgpeth, A., Krebs, L., van Asperen, H., Melack, J.M., **Gewirtzman, J.**, Shahan, J., da Silva, J., Castro, J., Castro, F., Hoyt, A., Roberti, D.R., Jackson, R.B., Fleischmann, A.S.
+- [B31I-1860](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2074164) · Poster · Wednesday 9 December, 08:30–12:00. **Seasonal changes in tree stem methane emissions in an Amazonian flooded forest.** Lamb, J., **Gewirtzman, J.**, Krebs, L., Melack, J.M., van Asperen, H., Hedgpeth, A., Stern, R., dos Santos, D., Jackson, R.B., da Silva, T.G., Fleischmann, A.S., Hoyt, A.
+- [B43H-2025](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2088654) · Poster · Thursday 10 December, 14:15–17:45. **From point clouds to prop roots: Automated tree segmentation for estimating volume and surface area in tropical mangroves using terrestrial laser scanning.** Powell, E., **Gewirtzman, J.**, Xiong, L., Lagomasino, D., Morton, D.C., Fatoyinbo, T.
+- [B51F-1716](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2096981) · Poster · Friday 11 December, 08:30–12:00. **Seasonal and diurnal variability of dissolved CH₄ concentrations and diffusive CH₄ fluxes in an Amazon várzea floodplain.** van Asperen, H., da Silva, J., Melack, J.M., Hedgpeth, A., Krebs, L., Lamb, J., **Gewirtzman, J.**, Shahan, J., Stern, R., da Silva, T.G., dos Santos, D.M., Hoyt, A., Jackson, R.B.
+- [B51F-1722](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2095442) · Poster · Friday 11 December, 08:30–12:00. **Soil methane dynamics in a temperate forested wetland.** Dawn, A., Bugher, N., Matthes, J., Lutz, M., **Gewirtzman, J.**, Hegwood, N., Harvey, C.F., Holbrook, N.M.
+- [B52A-03](https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2090541) · Talk · Friday 11 December, 10:50–11:00 · Room 3011 - West. **Seasonal dynamics of methane ebullition and ecosystem water fluxes in a flooded Amazon forest.** Hedgpeth, A., Melack, J.M., van Asperen, H., da Silva, J., Krebs, L., Lamb, J., **Gewirtzman, J.**, da Silva, T.G., Shahan, J., Stern, R., dos Santos, D.M., Fleischmann, A.S., Hoyt, A., Jackson, R.B.

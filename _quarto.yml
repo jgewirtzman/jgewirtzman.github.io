@@ -4,8 +4,11 @@ project:
   pre-render: python3 _scripts/publications.py
   resources:
     - CNAME
+    - robots.txt
+    - papers/*.pdf
 
 website:
+  draft-mode: unlinked
   favicon: images/favicon.svg
   title: "Jon Gewirtzman"
   site-url: https://jongewirtzman.com
