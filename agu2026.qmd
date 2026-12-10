@@ -1,6 +1,5 @@
 ---
 title: "AGU 2026: Methane uptake by tree surfaces"
-draft: true
 include-in-header:
   text: '<meta name="robots" content="noindex, nofollow">'
 ---
@@ -15,19 +14,29 @@ Thanks for scanning. This page collects the papers behind the talk, including tw
 
 These are preprints and have not yet been peer reviewed. Each PDF includes its Supporting Information.
 
-- **Gewirtzman, J.**, Bréchet, L., Epron, D., Jeffrey, L., Machacova, K., Pangala, S., Savage, K., Ward, N., Stovall, A., Salas-Rabaza, J.A., Ribas, À., Poblador, S., Plain, C., Gauci, V., Escarmena, L., Dannoura, M., Blincow, H., Barba, J. (2026). Guidelines for measuring, reporting, and scaling greenhouse gas fluxes from tree stems across ecosystems. Preprint. [PDF](papers/Gewirtzman_et_al_2026_stem_flux_guidelines_preprint.pdf)
-- **Gewirtzman, J.**, Rosentreter, J.A. (2026). Consequential choices and hidden bias: data processing for chamber-based greenhouse-gas fluxes near detection limits. Preprint. [PDF](papers/Gewirtzman_Rosentreter_2026_chamber_flux_processing_preprint.pdf)
+### [Guidelines for measuring, reporting, and scaling greenhouse gas fluxes from tree stems across ecosystems](papers/Gewirtzman_et_al_2026_stem_flux_guidelines_preprint.pdf)
+
+**Gewirtzman, J.**, Bréchet, L., Epron, D., Jeffrey, L., Machacova, K., Pangala, S., Savage, K., Ward, N., Stovall, A., Salas-Rabaza, J.A., Ribas, À., Poblador, S., Plain, C., Gauci, V., Escarmena, L., Dannoura, M., Blincow, H., Barba, J. (2026). Preprint.
+
+[Download PDF (with Supporting Information)](papers/Gewirtzman_et_al_2026_stem_flux_guidelines_preprint.pdf){.btn .btn-primary}
+
+### [Consequential choices and hidden bias: data processing for chamber-based greenhouse-gas fluxes near detection limits](papers/Gewirtzman_Rosentreter_2026_chamber_flux_processing_preprint.pdf)
+
+**Gewirtzman, J.**, Rosentreter, J.A. (2026). Preprint.
+
+[Download PDF (with Supporting Information)](papers/Gewirtzman_Rosentreter_2026_chamber_flux_processing_preprint.pdf){.btn .btn-primary}
+
 
 ## Papers in the talk
 
 Listed in the order they appear in the talk.
 
-- **Gewirtzman, J.** (2026). [The global woody surface: A planetary interface for biodiversity, ecosystem function, and climate](https://doi.org/10.1111/gcb.70699). *Global Change Biology*.
-- **Gewirtzman, J.**, Raymond, P.A., Burrows, H., Jeffrey, L., Maher, D., Bradford, M.A., Hatala Matthes, J. (2026). [Ground-to-canopy tree methane fluxes: Implications for scaling and forest budgets](https://doi.org/10.22541/essoar.15012724/v1). Preprint, ESS Open Archive.
-- **Gewirtzman, J.**, Barba, J., Bréchet, L., Epron, D., Jeffrey, L.C., Macháčová, K., Ward, N.D. (2026). [Comment on "Assessment of modeling tree stem methane fluxes using gridded environmental data sets" by Zhao et al. (2026)](https://doi.org/10.22541/essoar.15012723/v1). Preprint, ESS Open Archive.
-- **Gewirtzman, J.**, Hegwood, N., Burrows, H., Lutz, M., Thompson, G., Duncan, B., Yang, M., Jurado, S., Marra, R., Hatala Matthes, J. (2026). [Contrasting controls on tree methane emissions in upland and wetland forests](https://doi.org/10.64898/2026.01.29.702553). Preprint, bioRxiv.
-- **Gewirtzman†, J.**, Arnold†, W., et al. (2025). [Methane emissions from upland tree stems reflect a balance of microbial production and consumption](https://doi.org/10.1101/2025.09.30.679632). Preprint, bioRxiv.
-- **Gewirtzman†, J.**, Arnold†, W., et al. (2025). [A diverse and distinct microbiome inside living trees](https://doi.org/10.1038/s41586-025-09316-0). *Nature*.
+- **Gewirtzman, J.** (2026). [The global woody surface: A planetary interface for biodiversity, ecosystem function, and climate](https://doi.org/10.1111/gcb.70699). *Global Change Biology*. [Read →](https://doi.org/10.1111/gcb.70699){.btn .btn-outline-primary .btn-sm}
+- **Gewirtzman, J.**, Raymond, P.A., Burrows, H., Jeffrey, L., Maher, D., Bradford, M.A., Hatala Matthes, J. (2026). [Ground-to-canopy tree methane fluxes: Implications for scaling and forest budgets](https://doi.org/10.22541/essoar.15012724/v1). Preprint, ESS Open Archive. [Read →](https://doi.org/10.22541/essoar.15012724/v1){.btn .btn-outline-primary .btn-sm}
+- **Gewirtzman, J.**, Barba, J., Bréchet, L., Epron, D., Jeffrey, L.C., Macháčová, K., Ward, N.D. (2026). [Comment on "Assessment of modeling tree stem methane fluxes using gridded environmental data sets" by Zhao et al. (2026)](https://doi.org/10.22541/essoar.15012723/v1). Preprint, ESS Open Archive. [Read →](https://doi.org/10.22541/essoar.15012723/v1){.btn .btn-outline-primary .btn-sm}
+- **Gewirtzman, J.**, Hegwood, N., Burrows, H., Lutz, M., Thompson, G., Duncan, B., Yang, M., Jurado, S., Marra, R., Hatala Matthes, J. (2026). [Contrasting controls on tree methane emissions in upland and wetland forests](https://doi.org/10.64898/2026.01.29.702553). Preprint, bioRxiv. [Read →](https://doi.org/10.64898/2026.01.29.702553){.btn .btn-outline-primary .btn-sm}
+- **Gewirtzman†, J.**, Arnold†, W., et al. (2025). [Methane emissions from upland tree stems reflect a balance of microbial production and consumption](https://doi.org/10.1101/2025.09.30.679632). Preprint, bioRxiv. [Read →](https://doi.org/10.1101/2025.09.30.679632){.btn .btn-outline-primary .btn-sm}
+- **Gewirtzman†, J.**, Arnold†, W., et al. (2025). [A diverse and distinct microbiome inside living trees](https://doi.org/10.1038/s41586-025-09316-0). *Nature*. [Read →](https://doi.org/10.1038/s41586-025-09316-0){.btn .btn-outline-primary .btn-sm}
 
 ## TreeGHGDB: help fill the gaps
 
